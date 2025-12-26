@@ -1,0 +1,28 @@
+{
+    "product_name": "GlowBoost Vitamin C Serum",
+    "concentration": "10% Vitamin C",
+    "skin_type": [
+        "Oily",
+        "Combination"
+    ],
+    "ingredients": [
+        "Vitamin C",
+        "Hyaluronic Acid"
+    ],
+    "benefits": {
+        "primary_benefits": [
+            "Brightening",
+            "Fades dark spots"
+        ],
+        "summary": "Brightening and Fades dark spots"
+    },
+    "usage": {
+        "recommended_usage": "Apply 2\u20133 drops in the morning before sunscreen",
+        "timing": "Morning"
+    },
+    "safety": {
+        "possible_side_effects": "Mild tingling for sensitive skin",
+        "precaution": "Patch test recommended for sensitive skin"
+    },
+    "price": 699
+}

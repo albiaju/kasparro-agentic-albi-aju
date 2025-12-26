@@ -1,0 +1,37 @@
+{
+    "page_type": "Comparison Page",
+    "products": {
+        "product_a": {
+            "name": "GlowBoost Vitamin C Serum"
+        },
+        "product_b": {
+            "name": "RadiantGlow Serum"
+        }
+    },
+    "comparison": {
+        "price": {
+            "GlowBoost Vitamin C Serum": 699,
+            "RadiantGlow Serum": 799
+        },
+        "ingredients": {
+            "GlowBoost Vitamin C Serum": [
+                "Vitamin C",
+                "Hyaluronic Acid"
+            ],
+            "RadiantGlow Serum": [
+                "Vitamin C",
+                "Niacinamide"
+            ]
+        },
+        "benefits": {
+            "GlowBoost Vitamin C Serum": [
+                "Brightening",
+                "Fades dark spots"
+            ],
+            "RadiantGlow Serum": [
+                "Skin Brightening",
+                "Even tone"
+            ]
+        }
+    }
+}
